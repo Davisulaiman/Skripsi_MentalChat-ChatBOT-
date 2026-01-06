@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+transformers
+peft
+accelerate
+bitsandbytes
+scipy
+gradio
